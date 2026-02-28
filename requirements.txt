@@ -1,0 +1,7 @@
+# Image Recognition System – Dependencies
+
+tensorflow>=2.15.0
+opencv-python>=4.9.0
+flask>=3.0.0
+numpy>=1.24.0
+werkzeug>=3.0.0

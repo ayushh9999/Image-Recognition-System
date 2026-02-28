@@ -76,7 +76,7 @@
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/image-recognition-system.git
+git clone https://github.com/ayushh9999/Image-Recognition-System.git
 cd image-recognition-system
 ```
 

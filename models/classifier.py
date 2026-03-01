@@ -15,7 +15,7 @@ from tensorflow.keras.applications.efficientnet_v2 import (
     decode_predictions,
 )
 
-from config import MODEL_INPUT_SIZE, TOP_K_PREDICTIONS
+from config import MODEL_INPUT_SIZE
 
 
 def _clean_label(raw_name: str) -> str:

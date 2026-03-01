@@ -22,6 +22,4 @@ DEBUG = os.environ.get("FLASK_DEBUG", "True").lower() in ("true", "1", "yes")
 HOST = os.environ.get("FLASK_HOST", "0.0.0.0")
 PORT = int(os.environ.get("FLASK_PORT", 5000))
 
-# Prediction settings
-TOP_K_PREDICTIONS = 5  # Number of top predictions to return
-CONFIDENCE_THRESHOLD = 0.01  # Minimum confidence to display
+
